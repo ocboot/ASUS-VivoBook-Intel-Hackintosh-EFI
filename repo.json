@@ -1,0 +1,148 @@
+{
+  "repo": "ASUS-VivoBook-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ASUS VivoBook Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS VivoBook Intel (18 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "asus",
+    "vivobook"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X415 X515 V5200",
+      "slug": "asus-vivobook-x415-x515-v5200-efi",
+      "title_en": "ASUS VivoBook X415 X515 V5200",
+      "folder": "ASUS-VivoBook-X415-X515-V5200",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X430",
+      "slug": "asus-vivobook-x430-efi",
+      "title_en": "ASUS VivoBook X430",
+      "folder": "ASUS-VivoBook-X430",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X450",
+      "slug": "asus-vivobook-x450-efi",
+      "title_en": "ASUS VivoBook X450",
+      "folder": "ASUS-VivoBook-X450",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X455LJ X555LB VM590L",
+      "slug": "asus-vivobook-x455lj-x555lb-vm590l-efi",
+      "title_en": "ASUS VivoBook X455LJ X555LB VM590L",
+      "folder": "ASUS-VivoBook-X455LJ-X555LB-VM590L",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X456",
+      "slug": "asus-vivobook-x456-efi",
+      "title_en": "ASUS VivoBook X456",
+      "folder": "ASUS-VivoBook-X456",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X509 Y5200",
+      "slug": "asus-vivobook-x509-y5200-efi",
+      "title_en": "ASUS VivoBook X509 Y5200",
+      "folder": "ASUS-VivoBook-X509-Y5200",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X510",
+      "slug": "asus-vivobook-x510-efi",
+      "title_en": "ASUS VivoBook X510",
+      "folder": "ASUS-VivoBook-X510",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X512",
+      "slug": "asus-vivobook-x512-efi",
+      "title_en": "ASUS VivoBook X512",
+      "folder": "ASUS-VivoBook-X512",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X530 S5300",
+      "slug": "asus-vivobook-x530-s5300-efi",
+      "title_en": "ASUS VivoBook X530 S5300",
+      "folder": "ASUS-VivoBook-X530-S5300",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X541",
+      "slug": "asus-vivobook-x541-efi",
+      "title_en": "ASUS VivoBook X541",
+      "folder": "ASUS-VivoBook-X541",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X542 FL8000",
+      "slug": "asus-vivobook-x542-fl8000-efi",
+      "title_en": "ASUS VivoBook X542 FL8000",
+      "folder": "ASUS-VivoBook-X542-FL8000",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X550",
+      "slug": "asus-vivobook-x550-efi",
+      "title_en": "ASUS VivoBook X550",
+      "folder": "ASUS-VivoBook-X550",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X556",
+      "slug": "asus-vivobook-x556-efi",
+      "title_en": "ASUS VivoBook X556",
+      "folder": "ASUS-VivoBook-X556",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X571GT VX6O",
+      "slug": "asus-vivobook-x571gt-vx6o-efi",
+      "title_en": "ASUS VivoBook X571GT VX6O",
+      "folder": "ASUS-VivoBook-X571GT-VX6O",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X571LH_F571LH",
+      "slug": "asus-vivobook-x571lh-f571lh-efi",
+      "title_en": "ASUS VivoBook X571LH F571LH",
+      "folder": "ASUS-VivoBook-X571LH-F571LH",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X580",
+      "slug": "asus-vivobook-x580-efi",
+      "title_en": "ASUS VivoBook X580",
+      "folder": "ASUS-VivoBook-X580",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X705",
+      "slug": "asus-vivobook-x705-efi",
+      "title_en": "ASUS VivoBook X705",
+      "folder": "ASUS-VivoBook-X705",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ASUS/VivoBook/X75VCP",
+      "slug": "asus-vivobook-x75vcp-efi",
+      "title_en": "ASUS VivoBook X75VCP",
+      "folder": "ASUS-VivoBook-X75VCP",
+      "version": "1.0.8"
+    }
+  ]
+}
